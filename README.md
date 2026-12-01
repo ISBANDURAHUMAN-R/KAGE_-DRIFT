@@ -5,8 +5,7 @@
 </p>
 
 <p align="center">
-  **MASTER THE CORNER. OWN THE NIGHT.**
-  
+          MASTER THE CORNER. OWN THE NIGHT.
   Enter the streets. Feel the speed. Become the shadow.
 </p>
 
