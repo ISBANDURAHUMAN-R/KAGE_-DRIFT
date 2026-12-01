@@ -1,84 +1,146 @@
+# ◈ KAGE DRIFT — 3D Anime-Inspired Cyberpunk Drift Racing
+
 <p align="center">
-  <img src="assets/banner.png" alt="KAGE_-DRIFT Banner" width="100%">
+  <img src="assets/banner.png" alt="KAGE_DRIFT Banner" width="100%">
 </p>
 
-# 🏎️ KAGE DRIFT // 影ドリフト
+<p align="center">
+  **MASTER THE CORNER. OWN THE NIGHT.**
+  
+  Enter the streets. Feel the speed. Become the shadow.
+</p>
 
-[![Deploy to GitHub Pages](https://github.com/ISBANDURAHUMAN-R/KAGE_-DRIFT/actions/workflows/deploy.yml/badge.svg)](https://github.com/ISBANDURAHUMAN-R/KAGE_-DRIFT/actions/workflows/deploy.yml)
-[![Live Demo](https://img.shields.io/badge/Play_Live-GitHub_Pages-00f0ff?style=for-the-badge&logo=google-chrome&logoColor=white)](https://isbandurahuman-r.github.io/KAGE_-DRIFT/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat)](./LICENSE)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.4-blue?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Three.js](https://img.shields.io/badge/Three.js-r165-black?logo=three.js&logoColor=white)](https://threejs.org/)
-[![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
+<p align="center">
+  <a href="https://isbandurahuman-r.github.io/KAGE_-DRIFT/">
+    <img src="https://img.shields.io/badge/PLAY-LIVE_GAME-DC143C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play KAGE DRIFT">
+  </a>
+</p>
 
-### MASTER THE CORNER. OWN THE NIGHT.
-
-**ENTER THE STREETS. FEEL THE SPEED. BECOME THE SHADOW.**
-
-Welcome to **KAGE DRIFT**, a high-octane 3D anime-inspired cyberpunk drifting experience built with **Three.js**, **React 18**, **Tailwind CSS**, and **Vite**. Immerse yourself in the underground JDM racing scene, master challenging corners, unleash your nitro, and create your own legend on the streets.
-
-🏎️ **Play Instantly in Browser**: [https://isbandurahuman-r.github.io/KAGE_-DRIFT/](https://isbandurahuman-r.github.io/KAGE_-DRIFT/)
-
-<pre>
-    ██╗  ██╗ █████╗  ██████╗ ███████╗
-    ██║ ██╔╝██╔══██╗██╔════╝ ██╔════╝
-    █████╔╝ ███████║██║  ███╗█████╗
-    ██╔═██╗ ██╔══██║██║   ██║██╔══╝
-    ██║  ██╗██║  ██║╚██████╔╝███████╗
-    ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝
-</pre>
+<p align="center">
+  <a href="https://github.com/ISBANDURAHUMAN-R/KAGE_-DRIFT/actions/workflows/deploy.yml">
+    <img src="https://github.com/ISBANDURAHUMAN-R/KAGE_-DRIFT/actions/workflows/deploy.yml/badge.svg" alt="Deploy to GitHub Pages">
+  </a>
+  <img src="https://img.shields.io/badge/TypeScript-5.4-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Three.js-r165-black?style=flat-square&logo=threedotjs" alt="Three.js">
+  <img src="https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/Vite-5.4-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+</p>
 
 ---
 
-## 🌃 THE EXPERIENCE
+## ✴︎ About
 
-The streets never sleep. The engines never rest.
+**KAGE DRIFT** is a browser-based 3D drifting experience inspired by underground JDM racing and futuristic cyberpunk aesthetics.
 
-KAGE DRIFT brings together Japanese street racing culture, futuristic cyberpunk aesthetics, and adrenaline-fueled drifting.
+Built with Three.js, React 18, TypeScript, Tailwind CSS, and Vite, the game puts players behind the wheel to master corners, control high-speed drifts, activate nitro boosts, and race through a neon-lit environment.
 
-Whether you're chasing the perfect drift, pushing your car to its limits, or exploring the world of underground racing, every moment is about speed, precision, and style.
+Play directly in your browser without installing a desktop game.
 
----
+## ❖ Key Features
 
-## 🎮 CONTROLS
+- **3D Racing Environment:** Immersive browser-based racing powered by Three.js and WebGL.
+- **Drift Mechanics:** Speed-responsive steering and handbrake-based drifting.
+- **Nitro Boost:** Activate N₂O hyper boost for additional acceleration.
+- **Dynamic Camera:** Switch between chase, far, and hood camera views.
+- **Mobile Gamepad:** Touch-friendly steering, acceleration, braking, drift, and nitro controls.
+- **Racing HUD:** Tachometer, interactive minimap, audio controls, and music selector.
+- **Track Reset:** Quickly return to the track centerline.
+- **Responsive Experience:** Keyboard and touch-based gameplay.
+
+## ➴ System Architecture
+
+```mermaid
+flowchart TD
+    A["Player Input"] --> B["React Game Interface"]
+
+    B --> C["Input Controller"]
+    C --> D["Vehicle Physics and Movement"]
+
+    subgraph Racing["3D Racing Engine"]
+        D --> E["Acceleration and Braking"]
+        D --> F["Steering and Drift"]
+        D --> G["Nitro Boost"]
+        E --> H["Vehicle State"]
+        F --> H
+        G --> H
+    end
+
+    H --> I["Three.js Scene"]
+    I --> J["3D Vehicle Rendering"]
+    I --> K["Track and Environment"]
+    I --> L["Dynamic Camera"]
+
+    H --> M["Racing HUD"]
+    M --> N["Tachometer and Minimap"]
+    M --> O["Audio Controls"]
+
+    P["Keyboard Controls"] --> C
+    Q["Mobile Touch Gamepad"] --> C
+
+    I --> R["WebGL Rendering"]
+    R --> S["Browser Display"]
+```
+
+## ❖ Controls
 
 ### Desktop Keyboard
+
 | Key | Function |
-| :--- | :--- |
-| **`W` / `↑`** | Accelerate Straight Forward |
-| **`S` / `↓`** | Carbon Brakes / Reverse Straight Backward |
-| **`A` / `←`** | Steer Left (Speed-responsive dynamic heading) |
-| **`D` / `→`** | Steer Right (Speed-responsive dynamic heading) |
-| **`SPACE`** | Handbrake (Hold while steering at speed to initiate drift) |
-| **`SHIFT`** | Ignite N₂O Hyper Boost |
-| **`C`** | Cycle Camera (Dynamic Chase ➔ Far ➔ Hood View) |
-| **`R`** | Quick Track Centerline Reset |
+|---|---|
+| `W` / `↑` | Accelerate |
+| `S` / `↓` | Brake / Reverse |
+| `A` / `←` | Steer left |
+| `D` / `→` | Steer right |
+| `SPACE` | Handbrake / Drift |
+| `SHIFT` | Activate N₂O boost |
+| `C` | Cycle camera views |
+| `R` | Reset to track centerline |
 
-### Mobile & Touch Gamepad
-- **Left Thumb**: Responsive `◀` / `▶` steering buttons.
-- **Right Thumb**: Ergonomic `▲ GAS`, `▼ BRK`, `DRIFT`, and `N2O` action pedals.
-- **HUD Controls**: Centered tachometer, top-right interactive minimap, audio mute toggle, and music track selector.
+### Mobile Touch Gamepad
 
----
+- **Left Thumb:** Left and right steering.
+- **Right Thumb:** Accelerate, brake, drift, and N₂O boost.
+- **HUD:** Tachometer, minimap, audio mute, and music selector.
 
-## ⚡ LOCAL DEVELOPMENT
+## ⬢ Technologies Used
+
+- **Frontend:** React 18, TypeScript 5.4
+- **3D Engine:** Three.js r165, WebGL
+- **Styling:** Tailwind CSS
+- **Build Tool:** Vite 5.4
+- **Deployment:** GitHub Pages
+- **Input:** Keyboard and touch controls
+
+## ⟡ Requirements
+
+- Modern web browser with WebGL support.
+- Node.js and npm for local development.
+- Internet connection for the hosted version.
+
+## ▲ Installation
 
 ```bash
-# 1. Install dependencies
+git clone https://github.com/ISBANDURAHUMAN-R/KAGE_-DRIFT.git
+cd KAGE_-DRIFT
+
 npm install
-
-# 2. Start local development server
 npm run dev
+```
 
-# 3. Compile optimized production build
+Open the local development URL provided by Vite.
+
+### Production Build
+
+```bash
 npm run build
-
-# 4. Preview local production build
 npm run preview
 ```
 
----
+## ※ Developer
 
-## 📄 LICENSE
+**Created, Developed & Owned by Isbandu Rahuman R**
 
-This project is open-source and licensed under the [MIT License](./LICENSE) © 2026 ISBANDU RAHUMAN R.
+GitHub: [ISBANDURAHUMAN-R](https://github.com/ISBANDURAHUMAN-R)
+
+KAGE DRIFT is an independently developed 3D browser racing game combining drifting mechanics, JDM-inspired visuals, and cyberpunk atmosphere.
